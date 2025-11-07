@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand Colors */
+  --bg: #F0E4D6;          /* Warm beige backdrop */
+  --paper: #FAF7F2;       /* Soft off-white */
+  --ink: #23302A;         /* Deep green charcoal */
+  --muted: #6E756F;       /* Muted gray-green */
+
+  /* Product Line Colors */
+  --classic: #B45E3B;     /* Terracotta */
+  --infused: #7A9B73;     /* Sage green */
+  --nicNavy: #122131;     /* Deep navy */
+  --nicPlus: #22C55E;     /* Bright green + */
+
+  /* Shadows */
+  --shadow1: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow2: 0 12px 36px rgba(0, 0, 0, 0.08);
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-ink font-ui antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  p {
+    @apply leading-[1.7];
+  }
+
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Subheadings in all caps with tracking */
+  .subhead {
+    @apply uppercase tracking-[0.1em] text-sm font-medium text-muted;
+  }
+
+  /* Accent bars for product cards */
+  .accent-bar {
+    @apply h-1 w-full transition-all duration-300;
+  }
+
+  /* Matte button styles */
+  .btn {
+    @apply px-6 py-3 rounded-lg font-medium transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-ink text-paper shadow-elev1 hover:shadow-elev2;
+  }
+
+  .btn-primary:hover {
+    background-color: rgba(35, 48, 42, 0.9);
+  }
+
+  .btn-secondary {
+    @apply bg-paper text-ink shadow-elev1;
+  }
+
+  .btn-secondary:hover {
+    background-color: rgba(250, 247, 242, 0.8);
+  }
+
+  /* Card styles */
+  .card {
+    @apply bg-paper rounded-xl shadow-elev1 transition-all duration-300 hover:shadow-elev2 hover:-translate-y-1;
+  }
+
+  /* Notice/Disclaimer styles */
+  .notice {
+    @apply text-sm text-muted border-l-2 border-muted pl-4 py-2;
+  }
+
+  .warning-notice {
+    @apply text-sm text-ink border-l-2 border-nicPlus pl-4 py-2;
+    background-color: rgba(34, 197, 94, 0.05);
+  }
+}
+
+@layer utilities {
+  /* Text gradient utilities */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r;
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "classic",
+    "name": "Higs Classic",
+    "tagline": "Premium Hemp Pre-Rolls",
+    "description": "The original ritual. Slow, even burn. Crafted from premium hemp flower for those who appreciate the understated.",
+    "color": "#B45E3B",
+    "price": 22,
+    "packCount": 16,
+    "image": "/images/classic-pack.webp",
+    "disclaimer": "Hemp-derived. THC-free. Not intended to diagnose, treat, cure, or prevent any disease. Compliant with U.S. Farm Bill.",
+    "nicotine": false,
+    "features": [
+      "Premium hemp flower",
+      "Slow, even burn",
+      "Matte finish paper",
+      "16 pre-rolls per pack"
+    ]
+  },
+  {
+    "slug": "infused",
+    "name": "Higs Infused",
+    "tagline": "Premium Hemp Pre-Rolls",
+    "description": "Subtle aromatics. Natural finish. Premium hemp flower infused with botanical terpenes for an elevated experience.",
+    "color": "#7A9B73",
+    "price": 26,
+    "packCount": 16,
+    "image": "/images/infused-pack.webp",
+    "disclaimer": "Hemp-derived. THC-free. Not intended to diagnose, treat, cure, or prevent any disease. Compliant with U.S. Farm Bill.",
+    "nicotine": false,
+    "features": [
+      "Premium hemp flower",
+      "Botanical terpene infusion",
+      "Enhanced aromatics",
+      "16 pre-rolls per pack"
+    ]
+  },
+  {
+    "slug": "nic-plus",
+    "name": "Higs NIC+",
+    "tagline": "Premium Hemp Pre-Rolls",
+    "description": "The familiar ritual, refined. Hemp-based pre-roll with nicotine infusion for those transitioning or seeking an alternative.",
+    "color": "#122131",
+    "accentColor": "#22C55E",
+    "price": 25,
+    "packCount": 16,
+    "image": "/images/nicplus-pack.webp",
+    "disclaimer": "⚠️ This product contains nicotine. Nicotine is an addictive chemical. For adults 21+ only.",
+    "nicotine": true,
+    "features": [
+      "Premium hemp flower",
+      "Nicotine infusion",
+      "Familiar ritual",
+      "16 pre-rolls per pack (2 rows of 8)"
+    ]
+  }
+]
